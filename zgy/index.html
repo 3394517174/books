@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知阅书店 - 首页</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入字体图标（用于联系我们页） -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="Images/0.jpg" alt="知阅书店logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html">书籍展示</a></li>
+                <li><a href="about.html">书店介绍</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 轮播图 -->
+    <div class="banner">
+        <div class="banner-slide active">
+            <img src="Images/7.jpg" alt="书店轮播图1">
+            <div class="banner-text">
+                <h1>知阅书店</h1>
+                <p>在文字里，遇见更好的世界</p>
+            </div>
+        </div>
+        <div class="banner-slide">
+            <img src="Images/8.jpg" alt="书店轮播图2">
+            <div class="banner-text">
+                <h1>精选好书</h1>
+                <p>每一本，都是思想的沉淀</p>
+            </div>
+        </div>
+        <div class="banner-slide">
+            <img src="Images/9.jpg" alt="书店轮播图3">
+            <div class="banner-text">
+                <h1>阅读空间</h1>
+                <p>静享属于你的阅读时光</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 推荐书籍 -->
+    <section class="products">
+        <h2 class="section-title">热门推荐</h2>
+        <div class="product-list">
+            <div class="product-item">
+                <div class="product-img">
+                    <img src="Images/1.jpg" alt="书籍1">
+                </div>
+                <div class="product-info">
+                    <h3>《活着》</h3>
+                    <p>余华经典作品，讲述生命的韧性与力量</p>
+                    <p class="price">¥39.8</p>
+                </div>
+            </div>
+            <div class="product-item">
+                <div class="product-img">
+                    <img src="Images/2.jpg" alt="书籍2">
+                </div>
+                <div class="product-info">
+                    <h3>《百年孤独》</h3>
+                    <p>马尔克斯代表作，魔幻现实主义经典</p>
+                    <p class="price">¥58.0</p>
+                </div>
+            </div>
+            <div class="product-item">
+                <div class="product-img">
+                    <img src="images/3.jpg" alt="书籍3">
+                </div>
+                <div class="product-info">
+                    <h3>《三体》</h3>
+                    <p>刘慈欣科幻巨著，包揽雨果奖等多项大奖</p>
+                    <p class="price">¥45.0</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>© 2025 知阅书店 版权所有 | 图形图像处理课程应用作品</p>
+    </footer>
+
+    <!-- 轮播图JS -->
+    <script>
+        // 轮播图自动切换
+        const slides = document.querySelectorAll('.banner-slide');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        setInterval(nextSlide, 5000); // 每5秒切换一次
+    </script>
+</body>
+</html>
